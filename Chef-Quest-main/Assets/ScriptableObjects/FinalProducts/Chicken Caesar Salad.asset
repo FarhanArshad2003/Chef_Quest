@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cdc8b326971b14e9913d44588a6e08, type: 3}
+  m_Name: Chicken Caesar Salad
+  m_EditorClassIdentifier: 
+  ingredientName: Chicken Caesar Salad
+  icon: {fileID: 21300000, guid: 98ac967b587038748bcd7c3a0f944c3a, type: 3}
+  prefab: {fileID: 8697875843054359314, guid: dcf09be55a211164eb00581b5ff15090, type: 3}
+  category: 7
+  state: 2

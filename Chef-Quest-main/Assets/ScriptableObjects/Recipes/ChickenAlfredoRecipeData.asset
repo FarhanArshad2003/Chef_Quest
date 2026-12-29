@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: ChickenAlfredoRecipeData
+  m_EditorClassIdentifier: 
+  dishName: Chicken Alfredo
+  orderIngredients:
+  - {fileID: 11400000, guid: 4f7718efa9cdf144482724a02c0e1c77, type: 2}
+  - {fileID: 11400000, guid: 4a5c08e429e8edf42bdca32f6b6090f5, type: 2}
+  - {fileID: 11400000, guid: 44fdd2a2f38e459448af6d748741f4d4, type: 2}
+  steps:
+  - stepName: Alfredo Sauce
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 4f7718efa9cdf144482724a02c0e1c77, type: 2}
+    - {fileID: 11400000, guid: 4a5c08e429e8edf42bdca32f6b6090f5, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 868dd249577ec1045b9f2f9ba5e141dd, type: 2}
+  - stepName: ' Cooked Chicken'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 44fdd2a2f38e459448af6d748741f4d4, type: 2}
+    station: 0
+    output: {fileID: 11400000, guid: cad3dedc49a123b48a06438dfd0b5574, type: 2}
+  - stepName: Chicken Alfredo
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: cad3dedc49a123b48a06438dfd0b5574, type: 2}
+    - {fileID: 11400000, guid: 868dd249577ec1045b9f2f9ba5e141dd, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 6a43a1ccafc2f1e4aa81ae5dfb9f4837, type: 2}
+  finalResult: {fileID: 11400000, guid: 6a43a1ccafc2f1e4aa81ae5dfb9f4837, type: 2}

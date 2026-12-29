@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: MargheritaPizzaRecipeData
+  m_EditorClassIdentifier: 
+  dishName: Margherita Pizza
+  orderIngredients:
+  - {fileID: 11400000, guid: f7c6da793d3132644a9426f3281df1a0, type: 2}
+  - {fileID: 11400000, guid: 2fe4ee2d49667604f923012d81407bc8, type: 2}
+  - {fileID: 11400000, guid: d48e42d39cdad214cb5904175b803096, type: 2}
+  - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+  - {fileID: 11400000, guid: 3b286e8c85571b84cb28f662ca4dbf05, type: 2}
+  steps:
+  - stepName: Dough
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: f7c6da793d3132644a9426f3281df1a0, type: 2}
+    - {fileID: 11400000, guid: 2fe4ee2d49667604f923012d81407bc8, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: c1f81cbd475a89b46b004eb2c1cdb85b, type: 2}
+  - stepName: ' Pizza Base'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: c1f81cbd475a89b46b004eb2c1cdb85b, type: 2}
+    station: 1
+    output: {fileID: 11400000, guid: 1eee464202274ee44bd950978a3eda01, type: 2}
+  - stepName: Tomato Sauce
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: d48e42d39cdad214cb5904175b803096, type: 2}
+    - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+    station: 6
+    output: {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+  - stepName: Margherita Pizza
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 1eee464202274ee44bd950978a3eda01, type: 2}
+    - {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+    - {fileID: 11400000, guid: 3b286e8c85571b84cb28f662ca4dbf05, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 8713f8e55942f834ca001b15c2a80053, type: 2}
+  finalResult: {fileID: 11400000, guid: 8713f8e55942f834ca001b15c2a80053, type: 2}

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: SpaghettiMeatballsRecipeData
+  m_EditorClassIdentifier: 
+  dishName: Spaghetti Meatballs
+  orderIngredients:
+  - {fileID: 11400000, guid: 71d3ce0d816a5a54cacbc0b1a9711518, type: 2}
+  - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+  - {fileID: 11400000, guid: d48e42d39cdad214cb5904175b803096, type: 2}
+  - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+  steps:
+  - stepName: Meat Mix
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+    - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+  - stepName: Tomato Sauce
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: d48e42d39cdad214cb5904175b803096, type: 2}
+    - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+  - stepName: Meatballs
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+    - {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 5745a7a38fd917045a1a99bf23544953, type: 2}
+  - stepName: ' Cooked Meatballs'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 5745a7a38fd917045a1a99bf23544953, type: 2}
+    station: 0
+    output: {fileID: 11400000, guid: 41789cdd9e855d64386e9203e9620d03, type: 2}
+  - stepName: ' Cooked Pasta'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 71d3ce0d816a5a54cacbc0b1a9711518, type: 2}
+    station: 3
+    output: {fileID: 11400000, guid: d3aefdef8964def4ab1e2ae4ad2760ee, type: 2}
+  - stepName: ' Spaghetti Meatballs'
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: d3aefdef8964def4ab1e2ae4ad2760ee, type: 2}
+    - {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+    - {fileID: 11400000, guid: 41789cdd9e855d64386e9203e9620d03, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 60a3c90e9e413a4489eb07f36189959f, type: 2}
+  finalResult: {fileID: 11400000, guid: 60a3c90e9e413a4489eb07f36189959f, type: 2}

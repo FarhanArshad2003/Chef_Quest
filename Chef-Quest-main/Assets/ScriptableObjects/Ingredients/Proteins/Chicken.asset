@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cdc8b326971b14e9913d44588a6e08, type: 3}
+  m_Name: Chicken
+  m_EditorClassIdentifier: 
+  ingredientName: Chicken
+  icon: {fileID: 21300000, guid: 4ad58839d3f3390498a9230f26ffe616, type: 3}
+  prefab: {fileID: 5871928184207910802, guid: 15239bfb5d1098c479365ded032ef009, type: 3}
+  category: 0
+  state: 0

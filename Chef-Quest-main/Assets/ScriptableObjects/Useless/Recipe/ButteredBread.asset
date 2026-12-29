@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 033fd3b367e0f844e8b6e793554098f7, type: 3}
+  m_Name: ButteredBread
+  m_EditorClassIdentifier: 
+  recipeID: 3
+  recipeName: Butter Bread
+  dishIcon: {fileID: 4568569225492256906, guid: df81a09cb47cf9b458900191d74072d3, type: 3}
+  resultIngredient: {fileID: 11400000, guid: 7452e748d898e5342bd7881015faa8c4, type: 2}
+  requiredIngredients:
+  - {fileID: 11400000, guid: 675f5a20cca223441b2dcf15ddde1ac7, type: 2}
+  - {fileID: 11400000, guid: 897c1cf683d4d5645926e0824e3d3455, type: 2}

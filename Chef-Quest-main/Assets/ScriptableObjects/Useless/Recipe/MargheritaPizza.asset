@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 033fd3b367e0f844e8b6e793554098f7, type: 3}
+  m_Name: MargheritaPizza
+  m_EditorClassIdentifier: 
+  recipeID: 0
+  recipeName: Margherita Pizza
+  requiredIngredients:
+  - {fileID: 11400000, guid: 1eee464202274ee44bd950978a3eda01, type: 2}
+  - {fileID: 11400000, guid: d1bba3b1231791d499bdddceb1107786, type: 2}
+  - {fileID: 11400000, guid: 3b286e8c85571b84cb28f662ca4dbf05, type: 2}
+  resultIngredient: {fileID: 11400000, guid: 8713f8e55942f834ca001b15c2a80053, type: 2}

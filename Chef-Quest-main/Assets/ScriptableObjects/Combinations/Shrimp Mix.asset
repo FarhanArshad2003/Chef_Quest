@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cdc8b326971b14e9913d44588a6e08, type: 3}
+  m_Name: Shrimp Mix
+  m_EditorClassIdentifier: 
+  ingredientName: Shrimp Mix
+  icon: {fileID: 7143586373401363173, guid: f4f76e1a5793cd0438e975acfaf65f65, type: 3}
+  prefab: {fileID: 674553615910169703, guid: ec28a5b80977abc48b35b0339e3f4897, type: 3}
+  category: 6
+  state: 1

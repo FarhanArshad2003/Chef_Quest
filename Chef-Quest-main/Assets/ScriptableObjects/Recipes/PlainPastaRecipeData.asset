@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: PlainPastaRecipeData
+  m_EditorClassIdentifier: 
+  dishName: ' Cooked Pasta'
+  orderIngredients:
+  - {fileID: 11400000, guid: 71d3ce0d816a5a54cacbc0b1a9711518, type: 2}
+  steps:
+  - stepName: ' Cooked Pasta'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 71d3ce0d816a5a54cacbc0b1a9711518, type: 2}
+    station: 3
+    output: {fileID: 11400000, guid: d3aefdef8964def4ab1e2ae4ad2760ee, type: 2}
+  finalResult: {fileID: 11400000, guid: d3aefdef8964def4ab1e2ae4ad2760ee, type: 2}

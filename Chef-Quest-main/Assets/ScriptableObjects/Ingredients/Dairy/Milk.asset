@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cdc8b326971b14e9913d44588a6e08, type: 3}
+  m_Name: Milk
+  m_EditorClassIdentifier: 
+  ingredientName: Milk
+  icon: {fileID: 21300000, guid: 7415b16f55b528d4a93843b76d478e03, type: 3}
+  prefab: {fileID: 7483488265571747597, guid: 5413e86693c374b4dafd319f1983b9e0, type: 3}
+  category: 1
+  state: 0

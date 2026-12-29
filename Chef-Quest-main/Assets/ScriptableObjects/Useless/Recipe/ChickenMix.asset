@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 033fd3b367e0f844e8b6e793554098f7, type: 3}
+  m_Name: ChickenMix
+  m_EditorClassIdentifier: 
+  recipeID: 0
+  recipeName: Chicken Mix
+  requiredIngredients:
+  - {fileID: 11400000, guid: 44fdd2a2f38e459448af6d748741f4d4, type: 2}
+  - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+  resultIngredient: {fileID: 11400000, guid: 4674773f648eede41baeec8eaccdcb58, type: 2}

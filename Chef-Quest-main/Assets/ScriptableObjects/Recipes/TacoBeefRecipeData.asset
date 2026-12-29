@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: TacoBeefRecipeData
+  m_EditorClassIdentifier: 
+  dishName: Beef Taco
+  orderIngredients:
+  - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+  - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+  - {fileID: 11400000, guid: 6f8bb20df83dfbb4e83eac575bf1fe2b, type: 2}
+  - {fileID: 11400000, guid: fdc9f8a9e8b3a3f4a988f7aff8f12f96, type: 2}
+  - {fileID: 11400000, guid: 022772fa0ae1664449a868115ee2dbd4, type: 2}
+  steps:
+  - stepName: Meat Mix
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+    - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+  - stepName: ' Warm Tortilla'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 6f8bb20df83dfbb4e83eac575bf1fe2b, type: 2}
+    station: 0
+    output: {fileID: 11400000, guid: 3cbd0d01a021ab24dbb91dffb4caef6e, type: 2}
+  - stepName: Beef Taco
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 3cbd0d01a021ab24dbb91dffb4caef6e, type: 2}
+    - {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+    - {fileID: 11400000, guid: fdc9f8a9e8b3a3f4a988f7aff8f12f96, type: 2}
+    - {fileID: 11400000, guid: 022772fa0ae1664449a868115ee2dbd4, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: 5f8770c3bedaee64bac86db4631acc4c, type: 2}
+  finalResult: {fileID: 11400000, guid: 5f8770c3bedaee64bac86db4631acc4c, type: 2}

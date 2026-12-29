@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d379d89443be64083ec24e00db392f, type: 3}
+  m_Name: BaconBurgerRecipeData
+  m_EditorClassIdentifier: 
+  dishName: Bacon Burger
+  orderIngredients:
+  - {fileID: 11400000, guid: d7d58f2014af5bd40a7937337d17cb83, type: 2}
+  - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+  - {fileID: 11400000, guid: 7bd4bebf22b15f64f83cea9c97e2c8eb, type: 2}
+  steps:
+  - stepName: Meat Mix
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: 006aea66267dc32499cd27811bf4d6e6, type: 2}
+    - {fileID: 11400000, guid: ab3f6b80696ecb542b6fc76308fdf4b1, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+  - stepName: ' Burger Patty'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: adc34d462a3e1294ba1abc985756ee0d, type: 2}
+    station: 0
+    output: {fileID: 11400000, guid: eecd5a3aaf1794347a584c6d3f831903, type: 2}
+  - stepName: ' Cooked Bacon'
+    procedureText: 
+    action: 1
+    inputs:
+    - {fileID: 11400000, guid: 7bd4bebf22b15f64f83cea9c97e2c8eb, type: 2}
+    station: 0
+    output: {fileID: 11400000, guid: 0e970e9b9f4d5ad4e953f347c0800b51, type: 2}
+  - stepName: Bacon Burger
+    procedureText: 
+    action: 0
+    inputs:
+    - {fileID: 11400000, guid: eecd5a3aaf1794347a584c6d3f831903, type: 2}
+    - {fileID: 11400000, guid: 0e970e9b9f4d5ad4e953f347c0800b51, type: 2}
+    - {fileID: 11400000, guid: d7d58f2014af5bd40a7937337d17cb83, type: 2}
+    station: 5
+    output: {fileID: 11400000, guid: cccd330f1e6cb1b45b14273c2a22646b, type: 2}
+  finalResult: {fileID: 11400000, guid: cccd330f1e6cb1b45b14273c2a22646b, type: 2}
